@@ -3,3 +3,4 @@ pandas
 openpyxl
 xlsxwriter
 ortools
+ortools==9.8.0
